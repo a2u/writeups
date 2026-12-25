@@ -1,4 +1,4 @@
-# Two Sum - Rust Solution
+# Two Sum
 
 ## Problem Description
 
